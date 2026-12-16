@@ -1,0 +1,97 @@
+<!DOCTYPE html>
+<html lang="de">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Kontakt &amp; Termin – Osteopathie Max Muster</title>
+<meta name="description" content="Termin vereinbaren bei Osteopathie Max Muster: Telefon, E-Mail, Sprechzeiten und Terminanfrage.">
+<link rel="icon" href="img/logo-muster-icon.svg" type="image/svg+xml">
+<link rel="apple-touch-icon" href="img/logo-muster-icon.png">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<header class="top">
+  <div class="wrap">
+    <a class="brand" href="index.html" aria-label="Zur Startseite"><img src="img/logo-muster-quer.svg" alt="Max Muster – Osteopathie"></a>
+    <button class="menu-toggle" aria-expanded="false" aria-controls="nav">Menü ☰</button>
+    <nav class="main" id="nav">
+      <a href="osteopathie.html">Osteopathie</a>
+      <a href="ablauf.html">Ablauf</a>
+      <a href="kosten.html">Kosten</a>
+      <a href="ueber-mich.html">Über mich</a>
+      <a class="btn" href="kontakt.html" aria-current="page">Termin vereinbaren</a>
+    </nav>
+  </div>
+</header>
+
+<main>
+  <section class="pagehead">
+    <div class="wrap">
+      <div class="crumbs"><a href="index.html">Start</a> / Kontakt</div>
+      <div class="eyebrow">Kontakt</div>
+      <h1>Termin vereinbaren</h1>
+      <p class="lead">Rufen Sie mich an oder schicken Sie eine kurze Anfrage. Während der Behandlungen kann ich nicht ans Telefon gehen – ich rufe Sie gern zurück.</p>
+    </div>
+  </section>
+
+  <section class="dark" style="padding-top:60px">
+    <div class="wrap contact">
+      <div>
+        <div class="status" id="status"><i></i><span></span></div>
+        <dl>
+          <dt>Praxis</dt><dd>Osteopathie Max Muster<br><span class="ph">[Straße Hausnummer]</span><br><span class="ph">[PLZ Ort]</span></dd>
+          <dt>Telefon</dt><dd><a href="tel:+49000000000"><span class="ph">[0391 000000]</span></a></dd>
+          <dt>E-Mail</dt><dd><a href="mailto:info@example.de"><span class="ph">[info@praxis-muster.de]</span></a></dd>
+        </dl>
+        <p style="margin-top:28px;display:flex;gap:12px;flex-wrap:wrap"><a class="btn" href="tel:+49000000000">Jetzt anrufen</a></p>
+        <div class="hours" style="margin-top:30px">
+          <h3 style="margin-top:0">Sprechzeiten</h3>
+          <table>
+            <tr data-d="1 2 3 4 5"><td>Montag – Freitag</td><td><span class="ph">[8:00 – 19:00]</span></td></tr>
+            <tr data-d="6"><td>Samstag</td><td><span class="ph">[nach Vereinbarung]</span></td></tr>
+            <tr data-d="0"><td>Sonntag</td><td>geschlossen</td></tr>
+          </table>
+          <p style="font-size:14.5px;opacity:.8;margin-bottom:0">Termine nur nach Vereinbarung. <span class="ph">[Hinweis zu Parkplätzen / Barrierefreiheit / Anfahrt]</span></p>
+        </div>
+      </div>
+      <form class="request" id="anfrage" novalidate>
+        <h3>Terminanfrage</h3>
+        <label for="f-name">Name *</label><input type="text" id="f-name" name="name" autocomplete="name">
+        <label for="f-tel">Telefon für Rückruf *</label><input type="tel" id="f-tel" name="tel" autocomplete="tel">
+        <label>Art des Termins</label>
+        <div class="opts"><label><input type="radio" name="art" value="Ersttermin" checked> Ersttermin</label><label><input type="radio" name="art" value="Folgetermin"> Folgetermin</label></div>
+        <label>Bevorzugte Zeit</label>
+        <div class="opts"><label><input type="checkbox" name="zeit" value="vormittags"> vormittags</label><label><input type="checkbox" name="zeit" value="nachmittags"> nachmittags</label><label><input type="checkbox" name="zeit" value="abends"> abends</label></div>
+        <label for="f-msg">Nachricht (optional)</label><textarea id="f-msg" name="msg" placeholder="z. B. Wunschtermin – bitte keine ausführlichen Gesundheitsangaben"></textarea>
+        <p style="margin:18px 0 0"><button class="btn" type="submit">Anfrage per E-Mail senden</button></p>
+        <p class="small">Beim Absenden öffnet sich Ihr E-Mail-Programm mit der vorbereiteten Anfrage. Es werden keine Daten über diese Website gespeichert. Hinweise in der <a href="datenschutz.html">Datenschutzerklärung</a>.</p>
+      </form>
+    </div>
+  </section>
+
+  <section class="alt">
+    <div class="wrap two">
+      <div><div class="eyebrow">Anfahrt</div><h2>So finden Sie mich</h2><p><span class="ph">[Wegbeschreibung: z. B. mit dem Auto über …, Bus/Bahn-Haltestelle …, Parkplätze direkt vor der Praxis.]</span></p></div>
+      <div class="info"><h3>Hinweis</h3><p style="margin:0">Aus Datenschutzgründen ist hier keine Karte eingebunden. Über diesen Link öffnen Sie die Adresse in OpenStreetMap: <a href="https://www.openstreetmap.org/" rel="noopener" target="_blank">Karte öffnen</a></p></div>
+    </div>
+  </section>
+</main>
+
+<footer>
+  <div class="wrap">
+    <span>© <span class="jahr">2026</span> Osteopathie Max Muster · Heilpraktiker</span>
+    <span class="spacer"></span>
+    <a href="kontakt.html">Kontakt</a><a href="impressum.html">Impressum</a><a href="datenschutz.html">Datenschutz</a>
+  </div>
+</footer>
+
+<script src="script.js"></script>
+<script>
+initKontakt({
+  email: 'info@example.de',              /* echte E-Mail-Adresse eintragen */
+  zeiten: [null,[8,19],[8,19],[8,19],[8,19],[8,19],null]   /* So, Mo … Sa – Sprechzeiten in Stunden */
+});
+</script>
+</body>
+</html>

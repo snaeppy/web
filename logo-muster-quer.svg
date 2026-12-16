@@ -1,0 +1,27 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 490 180" width="490" height="180">
+  <title>Max Muster – Osteopathie</title>
+  <circle cx="90" cy="90" r="78" fill="none" stroke="#c19a5b" stroke-width="1.5"/>
+  <circle cx="12" cy="90" r="3" fill="#c19a5b"/>
+  <circle cx="168" cy="90" r="3" fill="#c19a5b"/>
+  <circle cx="90" cy="90" r="72" fill="#e9f0ea"/>
+  <g fill="none" stroke="#8fae99" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round">
+    <circle cx="90" cy="33" r="9" stroke="#c19a5b"/>
+    <path d="M85 45 C85 49 83 52 77 54 C67 56 57 57 53 63 C49 69 51 78 57 86 C61 92 65 100 67 110 C68 118 65 128 67 142"/>
+    <path d="M95 45 C95 49 97 52 103 54 C113 56 123 57 127 63 C131 69 129 78 123 86 C119 92 115 100 113 110 C112 118 115 128 113 142"/>
+  </g>
+  <g fill="#2f4a3a" transform="translate(90 90) translate(-88.5 -95)">
+    <rect x="75" y="134.2" width="22" height="7.6" rx="3.8"/>
+    <rect x="79.5" y="124.3" width="21" height="7.4" rx="3.7"/>
+    <rect x="84" y="114.9" width="20" height="7.2" rx="3.6"/>
+    <rect x="85.5" y="106" width="19" height="7" rx="3.5"/>
+    <rect x="84" y="97.7" width="18" height="6.6" rx="3.3"/>
+    <rect x="81.5" y="89.9" width="17" height="6.2" rx="3.1"/>
+    <rect x="79" y="82.6" width="16" height="5.8" rx="2.9"/>
+    <rect x="78.5" y="75.3" width="15" height="5.4" rx="2.7"/>
+    <rect x="81" y="68.4" width="14" height="5.2" rx="2.6"/>
+    <rect x="84.5" y="62" width="13" height="5" rx="2.5"/>
+  </g>
+  <text x="190" y="96" font-family="Georgia, 'Times New Roman', serif" font-size="50" fill="#2f4a3a">Max Muster</text>
+  <line x1="192" y1="116" x2="234" y2="116" stroke="#c19a5b" stroke-width="2.5"/>
+  <text x="246" y="122" font-family="'Segoe UI', Helvetica, Arial, sans-serif" font-size="16" letter-spacing="5" fill="#2f4a3a">OSTEOPATHIE</text>
+</svg>

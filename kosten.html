@@ -1,0 +1,103 @@
+<!DOCTYPE html>
+<html lang="de">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Kosten &amp; Erstattung – Osteopathie Max Muster</title>
+<meta name="description" content="Honorar, Kostenrechner und häufige Fragen zur Erstattung durch private und gesetzliche Krankenkassen – Osteopathie Max Muster.">
+<link rel="icon" href="img/logo-muster-icon.svg" type="image/svg+xml">
+<link rel="apple-touch-icon" href="img/logo-muster-icon.png">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<header class="top">
+  <div class="wrap">
+    <a class="brand" href="index.html" aria-label="Zur Startseite"><img src="img/logo-muster-quer.svg" alt="Max Muster – Osteopathie"></a>
+    <button class="menu-toggle" aria-expanded="false" aria-controls="nav">Menü ☰</button>
+    <nav class="main" id="nav">
+      <a href="osteopathie.html">Osteopathie</a>
+      <a href="ablauf.html">Ablauf</a>
+      <a href="kosten.html" aria-current="page">Kosten</a>
+      <a href="ueber-mich.html">Über mich</a>
+      <a class="btn" href="kontakt.html">Termin vereinbaren</a>
+    </nav>
+  </div>
+</header>
+
+<main>
+  <section class="pagehead">
+    <div class="wrap">
+      <div class="crumbs"><a href="index.html">Start</a> / Kosten</div>
+      <div class="eyebrow">Honorar</div>
+      <h1>Kosten &amp; Erstattung</h1>
+      <p class="lead">Die Behandlung wird privat abgerechnet. Sie erhalten eine ordnungsgemäße Rechnung, die Sie bei Ihrer Versicherung einreichen können.</p>
+    </div>
+  </section>
+
+  <section style="padding-top:30px">
+    <div class="wrap two">
+      <div>
+        <h2>Honorar</h2>
+        <div class="price"><span>Erstbehandlung inkl. ausführlicher Anamnese<br><small>ca. 60 Minuten</small></span><b><span class="ph">[xx] €</span></b></div>
+        <div class="price"><span>Folgebehandlung<br><small>ca. 45–60 Minuten</small></span><b><span class="ph">[xx] €</span></b></div>
+        <p class="note">Bitte sagen Sie Termine, die Sie nicht wahrnehmen können, mindestens 24 Stunden vorher ab. Kurzfristig abgesagte Termine können in Rechnung gestellt werden.</p>
+      </div>
+      <form class="calc" id="calc" onsubmit="return false">
+        <h3 style="margin-top:0">Kostenrechner</h3>
+        <label for="anz">Anzahl Behandlungen: <b id="anzOut"></b></label>
+        <input type="range" id="anz" min="1" max="6" value="3">
+        <label for="art">Wie sind Sie versichert?</label>
+        <select id="art">
+          <option value="pkv">Private Krankenversicherung</option>
+          <option value="beihilfe">Beihilfe + private Versicherung</option>
+          <option value="zusatz">Heilpraktiker-Zusatzversicherung</option>
+          <option value="gkv">Gesetzlich versichert</option>
+          <option value="selbst">Selbstzahler</option>
+        </select>
+        <div class="out"><span>Voraussichtliche Kosten</span><b id="gesamt"></b></div>
+        <p class="note" id="hinweis" style="margin-top:10px"></p>
+        <p class="note" style="margin:0"><span class="ph">Rechnet mit Beispielpreisen – in kosten.html anpassen.</span></p>
+      </form>
+    </div>
+  </section>
+
+  <section class="alt">
+    <div class="wrap" style="max-width:860px">
+      <div class="eyebrow">Häufige Fragen</div>
+      <h2>Fragen zur Erstattung</h2>
+      <div class="faq">
+        <details open><summary>Zahlt meine private Krankenversicherung?</summary><div>Private Krankenversicherungen erstatten Heilpraktikerleistungen je nach Tarif ganz oder teilweise. Ein Blick in Ihre Vertragsbedingungen oder ein kurzer Anruf bei der Versicherung schafft Klarheit.</div></details>
+        <details><summary>Bezuschusst meine gesetzliche Krankenkasse Osteopathie?</summary><div>Viele gesetzliche Kassen zahlen freiwillig einen Zuschuss – meist für eine begrenzte Anzahl an Sitzungen pro Jahr. Häufig wird dafür eine ärztliche Empfehlung („Privatrezept“) verlangt, manchmal auch die Mitgliedschaft des Behandlers in einem Berufsverband. Fragen Sie am besten vorab bei Ihrer Kasse nach.</div></details>
+        <details><summary>Was ist mit Beihilfe?</summary><div>Beihilfeberechtigte erhalten für Heilpraktikerleistungen in der Regel einen Teil der Kosten erstattet – nach den Höchstsätzen der jeweiligen Beihilfeverordnung.</div></details>
+        <details><summary>Brauche ich eine ärztliche Verordnung?</summary><div>Für die Behandlung selbst nicht. Für die Erstattung durch manche gesetzliche Kassen kann eine ärztliche Empfehlung aber nötig sein.</div></details>
+        <details><summary>Welche Angaben stehen auf der Rechnung?</summary><div>Datum, Diagnose, die erbrachten Leistungen mit Ziffern nach dem Gebührenverzeichnis für Heilpraktiker (GebüH) sowie der Betrag – so, wie es Versicherungen für die Erstattung benötigen.</div></details>
+        <details><summary>Wie viele Behandlungen sind nötig?</summary><div>Das ist individuell. Oft zeigt sich nach zwei bis drei Behandlungen, ob und wie die Osteopathie Sie unterstützen kann. Wir besprechen das gemeinsam nach jedem Termin.</div></details>
+      </div>
+    </div>
+  </section>
+</main>
+
+<footer>
+  <div class="wrap">
+    <span>© <span class="jahr">2026</span> Osteopathie Max Muster · Heilpraktiker</span>
+    <span class="spacer"></span>
+    <a href="kontakt.html">Kontakt</a><a href="impressum.html">Impressum</a><a href="datenschutz.html">Datenschutz</a>
+  </div>
+</footer>
+
+<script src="script.js"></script>
+<script>
+initCalc({
+  erst: 95, folge: 85,   /* Beispielpreise – bitte anpassen */
+  hinweise:{
+    pkv:'Je nach Tarif wird ein großer Teil oder der gesamte Betrag erstattet.',
+    beihilfe:'Beihilfe und private Versicherung teilen sich die Erstattung nach Ihren Bemessungssätzen.',
+    zusatz:'Die Zusatzversicherung übernimmt je nach Vertrag einen Teil – oft bis zu einem Jahreshöchstbetrag.',
+    gkv:'Viele Kassen bezuschussen Osteopathie freiwillig. Fragen Sie vorab nach den Bedingungen.',
+    selbst:'Sie erhalten nach jeder Behandlung eine Rechnung.'
+  }
+});
+</script>
+</body>
+</html>
